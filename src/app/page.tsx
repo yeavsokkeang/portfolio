@@ -93,8 +93,8 @@ const STATS = [
 
 const EXPERIENCES = [
   {
-    title: "Administrative Staff",
-    company: "Current Organization",
+    title: "Administrative",
+    company: "CJECT Company",
     period: "Present",
     description:
       "Currently handling administrative responsibilities, coordinating daily operations, managing documentation, and supporting organizational activities while continuing to develop technical and programming skills.",
@@ -121,7 +121,7 @@ const PROJECTS = [
     title: "Payroll Management System",
     description:
       "A payroll management project focused on organizing employee payroll operations and salary-related workflows. Developed to improve the management of payroll information through a structured system.",
-    tech: ["To be confirmed"],
+    tech: ["PHP","MySQL"],
     icon: Briefcase,
     accent: "cyan",
     image: "/projects/payroll.png",
@@ -405,7 +405,7 @@ function HeroSection() {
           transition={{ duration: 0.6, delay: 0.4 }}
           className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-4"
         >
-          Full-Stack Developer building web applications with Laravel, Vue.js,
+          Junior Backend Developer building web applications with Laravel, Vue.js,
           Next.js.
         </motion.p>
 
@@ -569,7 +569,7 @@ function AboutSection() {
                 <ul className="space-y-2 text-sm text-muted-foreground">
                   <li>Based in Phnom Penh, Cambodia</li>
                   <li>Open to remote & hybrid roles</li>
-                  <li>Web and mobile application development</li>
+                  <li>Web application development</li>
                   <li>Laravel, Vue.js,and Next.js</li>
                 </ul>
               </CardContent>
